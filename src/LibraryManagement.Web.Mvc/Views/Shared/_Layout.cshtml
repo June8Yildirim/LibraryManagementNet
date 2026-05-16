@@ -1,0 +1,113 @@
+@using LibraryManagement.Application.Services
+@inject ILibrarySettingsService LibraryService
+@{
+  var libId = Guid.Parse("10000000-0000-0000-0000-000000000003");
+  var settings = await LibraryService.GetLibrarySettings(libId);
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@ViewData["Title"] - @settings.LibraryName</title>
+
+  <!-- Tailwind JIT via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+    theme: {
+    extend: {
+    colors: {
+    ind: {
+    white: '#fdfdfd',
+    lightGray: '#eaeaea',
+    silver: '#c6c6c6',
+    gray: '#8d8d8d',
+    ash: '#636363',
+    dove: '#4b4b4b',
+    forest: '#333333',
+    charcoal: '#212121',
+    graphite: '#141414',
+    }
+    }
+    }
+    }
+    }
+  </script>
+
+  <!-- DaisyUI for base components -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+
+  <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+  <link rel="stylesheet" href="~/LibraryManagement.Web.Mvc.styles.css" asp-append-version="true" />
+</head>
+
+<body class="bg-ind-white text-ind-graphite min-h-screen flex flex-col font-sans">
+  <header class="bg-white border-b border-ind-lightGray shadow-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-4 h-16 flex items-center justify-between">
+      <!-- Left Side: Brand & Main Links -->
+      <div class="flex justify-between items-center w-full items-center gap-8">
+        <div
+          class="hidden lg:flex flex-col justify-start items-start text-right text-[11px] leading-tight text-ind-ash border-l border-ind-lightGray pl-6">
+          <a class="text-xl font-bold text-ind-charcoal hover:opacity-80 transition-opacity" asp-area=""
+             asp-controller="Home" asp-action="Index">
+            @settings.LibraryName
+          </a>
+          <div class="italic text-ind-gray">@settings.OpeningHours</div>
+        </div>
+        <!-- Right Side: Library Contact Info -->
+        <div class="hidden md:flex items-center gap-6">
+          <a class="text-sm font-medium hover:text-ind-dove transition-colors" asp-area="" asp-controller="Home"
+             asp-action="Index">Home</a>
+          <a class="text-sm font-medium hover:text-ind-dove transition-colors" asp-area="" asp-controller="Home"
+             asp-action="Privacy">Privacy</a>
+        </div>
+      </div>
+
+
+      <!-- Mobile Menu Button (Optional, can be expanded with JS) -->
+      <div class="md:hidden">
+        <button class="p-2 text-ind-charcoal">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main role="main" class="flex-grow container mx-auto px-4 py-8">
+    @RenderBody()
+  </main>
+
+  <footer class="bg-ind-charcoal text-ind-white py-8 border-t border-ind-forest">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+        <div class="text-ind-silver">
+          &copy; 2026 - <span class="font-semibold text-ind-white">@settings.LibraryName</span>
+        </div>
+        <div class="flex gap-6 items-center ">
+          <!-- Right Side: Library Contact Info -->
+          <a asp-area="" asp-controller="Home" asp-action="Privacy"
+             class="hover:text-ind-silver transition-colors">Privacy Policy</a>
+          <span class="text-ind-ash">|</span>
+          <span class="text-ind-gray italic">Management Portal</span>
+          <div
+            class="hidden lg:flex flex-col text-right text-[11px] leading-tight text-ind-ash border-l border-ind-lightGray pl-6">
+            <div class="font-bold text-ind-charcoal uppercase tracking-wider mb-0.5">Contact & Hours</div>
+            <div>@settings.Address</div>
+            <div>@settings.Email</div>
+            <div class="italic text-ind-gray">@settings.OpeningHours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="~/lib/jquery/dist/jquery.min.js"></script>
+  <script src="~/js/site.js" asp-append-version="true"></script>
+  @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>

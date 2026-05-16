@@ -1,0 +1,21 @@
+@model IEnumerable<LibraryManagement.Application.ViewModels.ListBooksViewModel>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+  @foreach (var book in Model)
+  {
+    <div class="card p-4 flex flex-row gap-4 items-start hover:shadow-lg transition-shadow">
+      <img src="@(string.IsNullOrEmpty(book.CoverImageUrl) ? "https://placehold.co/80x120?text=No+Cover" : book.CoverImageUrl)" 
+           alt="@book.Title" 
+           class="w-20 h-28 object-cover rounded shadow-sm border" />
+      
+      <div class="flex flex-col flex-1 gap-1">
+        <h3 class="card-title text-lg font-bold">@book.Title</h3>
+        <p class="card-text text-sm">@book.Author</p>
+        <span class="badge my-1">@book.Publisher</span>
+        <div class="mt-auto pt-2">
+          <a asp-action="Details" asp-route-id="@book.Id" class="btn btn-primary btn-sm">Details</a>
+        </div>
+      </div>
+    </div>
+  }
+</div>

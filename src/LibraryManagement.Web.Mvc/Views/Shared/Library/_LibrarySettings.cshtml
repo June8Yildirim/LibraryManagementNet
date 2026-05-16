@@ -1,0 +1,13 @@
+@model LibraryManagement.Application.ViewModels.LibrarySettingsViewModel
+
+<div class="card p-6 max-w-2xl mx-auto shadow-md">
+  <div class="flex flex-row flex-row justify-between items-center gap-2 text-center">
+    <h2 class="text-3xl font-bold text-ind-charcoal">@Model.LibraryName</h2>
+    <div class="divider my-2"></div>
+    <div class="flex flex-col gap-1 text-ind-ash">
+      <p class="flex items-center justify-center gap-2">
+        <span class="font-semibold text-ind-charcoal">Hours:</span> @Model.OpeningHours
+      </p>
+    </div>
+  </div>
+</div>

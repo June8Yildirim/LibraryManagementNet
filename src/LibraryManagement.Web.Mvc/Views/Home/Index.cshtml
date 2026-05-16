@@ -1,0 +1,16 @@
+@model LibraryManagement.Application.ViewModels.HomePageViewModel
+@{
+  ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center py-8">
+  <div class="mt-4">
+    <partial name="Library/_LibrarySettings" model="Model.LibrarySettingsViewModel" />
+  </div>
+  
+  <div class="divider my-8 px-4">Latest Books</div>
+
+  <div class="mt-4">
+    <partial name="Book/_HomeBookList" model="Model.ListBooksViewModel" />
+  </div>
+</div>

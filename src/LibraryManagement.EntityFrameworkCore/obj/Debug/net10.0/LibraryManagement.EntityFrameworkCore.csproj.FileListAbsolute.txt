@@ -1,0 +1,15 @@
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/bin/Debug/net10.0/LibraryManagement.EntityFrameworkCore.deps.json
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/bin/Debug/net10.0/LibraryManagement.EntityFrameworkCore.dll
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/bin/Debug/net10.0/LibraryManagement.EntityFrameworkCore.pdb
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/bin/Debug/net10.0/LibraryManagement.Core.dll
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/bin/Debug/net10.0/LibraryManagement.Core.pdb
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.csproj.AssemblyReference.cache
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.GeneratedMSBuildEditorConfig.editorconfig
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.AssemblyInfoInputs.cache
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.AssemblyInfo.cs
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.csproj.CoreCompileInputs.cache
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryM.9964EBE3.Up2Date
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.dll
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/refint/LibraryManagement.EntityFrameworkCore.dll
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/LibraryManagement.EntityFrameworkCore.pdb
+/Users/cuneytyildirim/Devs/NET/LibraryManagement/src/LibraryManagement.EntityFrameworkCore/obj/Debug/net10.0/ref/LibraryManagement.EntityFrameworkCore.dll
